@@ -24,6 +24,16 @@ const projects = [
     live: "https://mind-bridge-health.vercel.app/",
     featured: true,
   },
+  {
+    title: "LegalEase-AI",
+    description:
+      "AI-powered legal intelligence platform for Indian founders. LegalEase turns a business idea into a structured compliance report with licenses, risks, action steps, document verification, downloadable reports, and founder-friendly workspace tools.",
+    image: "/legalease-ai.png",
+    tags: ["React", "Python", "AI", "Legal"],
+    github: "https://github.com/aayush-dev01/legal-ease",
+    live: "https://legal-ease-founders.vercel.app/",
+    featured: true,
+  },
 ]
 
 export function ProjectsSection() {

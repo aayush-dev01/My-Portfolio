@@ -4,7 +4,7 @@ import { useEffect, useState } from "react"
 
 type Point = { x: number; y: number }
 
-export function CursorGlow() {
+export function PointerGlow() {
   const [position, setPosition] = useState<Point | null>(null)
   const [isVisible, setIsVisible] = useState(false)
 
@@ -49,4 +49,3 @@ export function CursorGlow() {
     </div>
   )
 }
-

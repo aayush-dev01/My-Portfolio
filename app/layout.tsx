@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next'
 import { Inter, Space_Grotesk } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
-import { CursorGlow } from '@/components/cursor-glow'
+import { PointerGlow } from '@/components/pointer-glow'
 
 const inter = Inter({ 
   subsets: ['latin'],
@@ -62,7 +62,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="dark">
       <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased noise`}>
-        <CursorGlow />
+        <PointerGlow />
         {children}
         <Analytics />
       </body>

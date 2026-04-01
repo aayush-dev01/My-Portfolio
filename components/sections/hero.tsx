@@ -58,7 +58,7 @@ export function HeroSection() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
+      <div className="relative z-10 max-w-4xl mx-auto px-6 text-center select-none cursor-default">
         <FadeIn delay={0.2}>
           <motion.div
             initial={{ scale: 0.9 }}
